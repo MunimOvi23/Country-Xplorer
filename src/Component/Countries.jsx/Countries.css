@@ -1,0 +1,16 @@
+.Countries{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.VisitedCountry {
+  display: inline-flex;
+  gap: 5px;
+  vertical-align: middle;
+}
+.VisitedCountry img {
+  width: 20px;
+  height: 20px;
+  object-fit: cover;
+}
